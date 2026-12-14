@@ -1,11 +1,10 @@
 # Pydantic typography
 
-## Brand fonts (from brand guidelines)
+## Brand fonts (for reference only)
 
-| Font | Style | Use |
-|------|-------|-----|
-| **IBM Plex Sans** | Bold, Regular, Light | Primary sans-serif. Body text, UI, general communications |
-| **IBM Plex Mono** | Bold, Regular, Light | Accent monospace. Titles, code snippets, technical content |
+| Font | Use |
+|------|-----|
+| **IBM Plex Sans** | Wordmark only |
 
 ## Website fonts (pydantic.dev implementation)
 
