@@ -26,6 +26,7 @@ Logomark + logotype side by side. Preferred format for most uses.
 Minimum clear space around the logo equals the width/height of the logomark on all sides.
 
 ### Colour variations
+- **Full colour on light**: Lithium logomark + Paper 950 (`#191711`) logotype. These are the `*-light.svg` files.
 - **Full colour on dark**: Lithium logomark + white (`#FFFFFF`) logotype. These are the `*-dark.svg` files.
 - **Monochromatic light**: White logomark + white logotype on Lithium or dark backgrounds
 - **Monochromatic dark**: Dark logomark + dark logotype on light backgrounds
