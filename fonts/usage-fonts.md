@@ -15,7 +15,9 @@ If this file and the pydantic.dev CSS disagree, the CSS wins. Update this file t
 A fusion of Penrose tiling shapes (darts and kites). Represents creativity, precision, and efficiency. Clean lines, harmonious angles.
 
 ### Logotype
-Set in **IBM plex sans medium**. Always use the logotype asset rather than typing the name, unless in running text.
+Set in **IBM Plex Sans Medium**.
+
+Always use the SVG files in this repo for the logo. Never type the name in a font to recreate it. Writing "Pydantic" in a sentence is fine. That's text, not the logo.
 
 ### Lockup
 Logomark + logotype side by side. Preferred format for most uses.
