@@ -15,7 +15,7 @@
 | **Dwight** | `--font-dwight` | 500 (Medium) | Headings |
 | **Roboto Mono** | `--font-mono` | 500 (Medium) | Monospace / code |
 
-Older pages still use FT System Mono for code and ABC Favorit for some buttons. Don't use them in new work.
+Older pages still use FT System Mono for code. Don't use it in new work. ABC Favorit is no longer used. Buttons use ABC Diatype.
 
 OpenType features enabled:
 - Diatype: `"ss01" on, "ss12" on, "liga" off`
